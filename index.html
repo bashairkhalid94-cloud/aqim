@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أقم: الصلاة في وقتها</title>
+<meta name="description" content="أقم: تطبيق مجاني بدون إعلانات يعينك على الصلاة في وقتها. وقف لله تعالى.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#121A2E;--sky:#1B2A4A;--gold:#D9B866;--paper:#F7F3EA;--ink:#1B2230;--mut:#5E6676}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.9 "Noto Naskh Arabic",system-ui,sans-serif}
+a{color:inherit}
+.hero h1{font-family:"Reem Kufi",sans-serif;font-size:clamp(44px,9vw,72px);line-height:1.15;margin:18px 0 6px;color:#fff}
+.hero .tag{font-size:clamp(20px,3.6vw,26px);margin:0 0 6px;color:var(--gold)}
+.hero .sub{margin:0 auto;max-width:30em;opacity:.85}
+.stores{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.stores a{background:#fff;color:var(--navy);text-decoration:none;border-radius:14px;padding:10px 22px;font-weight:700;min-width:170px}
+.stores a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+main{max-width:760px;margin:0 auto;padding:48px 20px 24px}
+h2{font-family:"Reem Kufi",sans-serif;font-size:30px;line-height:1.3;margin:40px 0 10px;color:var(--sky)}
+ul{margin:0;padding-inline-start:1.2em}
+li{margin:4px 0}
+.waqf{text-align:center;margin:56px 0 0;padding:28px 20px;border-top:1px solid #E2DACA;border-bottom:1px solid #E2DACA}
+.waqf p{margin:0}
+.waqf .h{font-size:24px;font-weight:700;color:var(--sky)}
+footer{text-align:center;padding:28px 20px 48px;color:var(--mut);font-size:16px}
+footer a{margin:0 10px}
+.saw{font-family:"Noto Naskh Arabic",serif;font-size:.8em}
+.mail{direction:ltr;unicode-bidi:isolate}
+.hero{position:relative;overflow:hidden;color:#fff;text-align:center;min-height:min(92vh,760px);display:flex;align-items:center;justify-content:center;padding:64px 20px 72px;background:#0B1330}
+.sky,.sky i,.sky svg{position:absolute;inset:0;width:100%;height:100%}
+.sky i{opacity:0;transition:opacity 1.6s ease}
+.sky i.on{opacity:1}
+.stars{transition:opacity 1.6s ease}
+.stars circle{animation:tw 3.2s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+.sun{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#FFE7A3;box-shadow:0 0 22px 8px #FFD36B88;transition:background 1.6s,box-shadow 1.6s}
+.sun.moon{background:#F1E3C2;box-shadow:0 0 14px 3px #F1E3C255}
+.hero .in{position:relative;z-index:1}
+.logo{width:110px;height:auto}
+.logo path{fill:none;stroke:var(--gold);stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-out forwards}
+.logo .d1{stroke-width:4}
+.logo .d2{stroke-width:2.5;opacity:.7;animation-delay:.6s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1,.hero .tag,.hero .sub,.hero .stores,.hero .now{opacity:0;animation:up .9s ease-out forwards}
+.hero h1{animation-delay:1s}.hero .tag{animation-delay:1.2s}.hero .now{animation-delay:1.35s}.hero .sub{animation-delay:1.5s}.hero .stores{animation-delay:1.7s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero .now{margin:0 0 10px;font-size:17px;color:#ffffffcc}
+.hero .now b{transition:opacity .5s}
+.hero h1{text-shadow:0 2px 24px #0006}
+.sec{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.sec.seen{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1,.hero .tag,.hero .sub,.hero .stores,.hero .now,.sec{opacity:1;transform:none}.logo path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header class="hero" id="hero">
+  <div class="sky" aria-hidden="true">
+    <i data-p="0" style="background:linear-gradient(180deg,#1D2350,#5B4677)"></i>
+    <i data-p="1" style="background:linear-gradient(180deg,#1A5E8C,#3D8DBF)"></i>
+    <i data-p="2" style="background:linear-gradient(180deg,#7A4A16,#A9742B)"></i>
+    <i data-p="3" style="background:linear-gradient(180deg,#3E1C3A,#94374A)"></i>
+    <i data-p="4" style="background:linear-gradient(180deg,#0B1330,#1E2B55)"></i>
+    <svg class="stars" viewBox="0 0 400 300" preserveAspectRatio="none"></svg>
+    <svg class="arc" viewBox="0 0 400 300" preserveAspectRatio="none">
+      <path d="M20 250 Q200 -40 380 250" fill="none" stroke="#ffffff55" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <span class="sun"></span>
+  </div>
+  <div class="in">
+    <svg class="logo" viewBox="0 0 100 120" aria-hidden="true">
+      <path class="d1" pathLength="1" d="M14 116V52C14 28 30 10 50 4c20 6 36 24 36 48v64Z"/>
+      <path class="d2" pathLength="1" d="M28 116V58c0-16 10-30 22-35 12 5 22 19 22 35v58Z"/>
+    </svg>
+    <h1>أقم</h1>
+    <p class="tag">الصلاة في وقتها</p>
+    <p class="now">وقت <b id="pn">الفجر</b></p>
+    <p class="sub">تطبيق مجاني بدون إعلانات ولا حسابات،<br>يعينك على المحافظة على صلاتك.</p>
+    <div class="stores">
+      <a href="https://apps.apple.com/app/id6848051420">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.aqim.waqf">Google Play</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="sec"><h2>الصلاة في وقتها</h2>
+  <ul>
+    <li>تنبيه لكل صلاة حسب موقعك، مع صوت الأذان</li>
+    <li>تذكير لطيف يوضّح كم باقي على خروج الوقت</li>
+    <li>تذكير بصلاة الجماعة قبل الإقامة للرجال</li>
+    <li>اتجاه القبلة، وويدجت للصلاة الجاية</li>
+  </ul></section>
+
+  <section class="sec"><h2>القرآن والذكر</h2>
+  <ul>
+    <li>مصحف المدينة كاملاً بخط مجمع الملك فهد</li>
+    <li>خط كبير وقراءة بالعرض، مناسبة لكبار السن</li>
+    <li>التفسير الميسر، وخطة ختمة لوردك اليومي</li>
+    <li>أذكار الصباح والمساء من حصن المسلم</li>
+  </ul></section>
+
+  <section class="sec"><h2>من هدي النبي <span class="saw">ﷺ</span></h2>
+  <ul>
+    <li>سنن وأحاديث صحيحة مرتبة حسب المواضيع</li>
+    <li>سنة جديدة كل أسبوع بتذكير لطيف</li>
+    <li>أسماء الله الحسنى مع اختبار لحفظها</li>
+  </ul></section>
+
+  <section class="sec"><h2>الصيام والحج</h2>
+  <ul>
+    <li>وضع رمضان، وست من شوال، وقضاء رمضان</li>
+    <li>تذكير بصيام الاثنين والخميس والأيام البيض</li>
+    <li>مناسك الحج والعمرة مع عدّاد للطواف والسعي</li>
+  </ul></section>
+
+  <section class="sec"><h2>خصوصيتك</h2>
+  <ul>
+    <li>كل بياناتك تبقى في جوالك فقط</li>
+    <li>ما فيه إعلانات ولا تتبّع ولا تسجيل دخول</li>
+  </ul></section>
+
+  <div class="waqf sec">
+    <p class="h">وقف لله تعالى</p>
+    <p>«من دلّ على خيرٍ فله مثلُ أجرِ فاعلِه» رواه مسلم</p>
+  </div>
+</main>
+
+<footer>
+  <a href="privacy/">سياسة الخصوصية</a>
+  <a href="privacy/#support">الدعم والتواصل</a>
+  <p>للتواصل: <a class="mail" href="mailto:aqimappsupport@gmail.com">aqimappsupport@gmail.com</a></p>
+</footer>
+<script>
+(function(){
+  var names=['الفجر','الظهر','العصر','المغرب','العشاء'];
+  // موضع الشمس على القوس لكل وقت (٠ شروق، ١ غروب)
+  var pos=[0.04,0.5,0.72,0.97,0.5];
+  var layers=document.querySelectorAll('.sky i'),sun=document.querySelector('.sun'),
+      stars=document.querySelector('.stars'),pn=document.getElementById('pn'),hero=document.getElementById('hero');
+  var ns='http://www.w3.org/2000/svg',seed=7;
+  function r(){seed=(seed*16807)%2147483647;return seed/2147483647}
+  for(var k=0;k<46;k++){var c=document.createElementNS(ns,'circle');c.setAttribute('cx',r()*400);c.setAttribute('cy',r()*190);
+    c.setAttribute('r',(r()*1.1+.35).toFixed(2));c.setAttribute('fill','#F3F0E6');c.style.animationDelay=(r()*3).toFixed(2)+'s';stars.appendChild(c)}
+  function place(t){var x=20+360*t, y=(1-t)*(1-t)*250+2*(1-t)*t*(-40)+t*t*250;
+    var w=hero.clientWidth,h=hero.clientHeight;sun.style.left=(x/400*w)+'px';sun.style.top=(y/300*h)+'px'}
+  var i=0;
+  function show(n){
+    layers.forEach(function(l,j){l.classList.toggle('on',j===n)});
+    stars.style.opacity=(n===4||n===0)?1:0;
+    sun.classList.toggle('moon',n===4);
+    sun.style.transition='left 1.6s ease,top 1.6s ease,background 1.6s,box-shadow 1.6s';
+    place(pos[n]);
+    pn.style.opacity=0;setTimeout(function(){pn.textContent=names[n];pn.style.opacity=1},300);
+  }
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  show(0);
+  if(!reduce)setInterval(function(){i=(i+1)%5;show(i)},3800);
+  addEventListener('resize',function(){place(pos[i])});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.sec').forEach(function(s){io.observe(s)});
+})();
+</script>
+</body>
+</html>
